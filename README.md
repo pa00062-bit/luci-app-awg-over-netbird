@@ -134,23 +134,6 @@ Verify `ip rule show` contains `from 192.168.20.0/24 lookup 2026`, and table `20
 
 ## Source and build notes
 
-The LuCI package source lives at:
-
-```text
-sdk/openwrt-sdk-mt7981/package/luci-app-awg-test/
-```
-
-The separate NetBird source/build project is:
-
-```text
-netbird-mg1300/
-```
-
-Build the LuCI package in a **matching OpenWrt SDK**:
-
-```sh
-make package/luci-app-awg-test/clean
-make package/luci-app-awg-test/compile V=s
 ```
 
 Review the NetBird project's existing `README.md` and `build-ipk.sh` for its custom MIPS build procedure. Do not assume binaries built for one router/firmware are compatible with another.
