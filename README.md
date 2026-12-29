@@ -1,4 +1,4 @@
-# AWG over NetBird for GL.iNet (Any router running 4.11 or newer firmware / OpenWrt Luci pre-installed
+# AWG over NetBird for GL.iNet (Any router running 4.11 or newer firmware) / OpenWrt Luci pre-installed
 
 A custom **LuCI setup wizard** for connecting a **Home** router and a **Travel** router using **AmneziaWG (AWG) over NetBird**. NetBird supplies peer-to-peer reachability; AWG carries selected Travel LAN traffic to the Home router for internet access.
 
