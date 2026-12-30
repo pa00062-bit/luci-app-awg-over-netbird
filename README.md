@@ -1,8 +1,8 @@
-# AWG over NetBird for GL.iNet (Any router running 4.11 or newer firmware) / OpenWrt Luci pre-installed
+# AWG over NetBird for GL.iNet (Any router running 4.11 or newer firmware since it has AmneziaWG pre-installed) / OpenWrt Luci pre-installed 
 
 A custom **LuCI setup wizard** for connecting a **Home** router and a **Travel** router using **AmneziaWG (AWG) over NetBird**. NetBird supplies peer-to-peer reachability; AWG carries selected Travel LAN traffic to the Home router for internet access.
 
-> **Project status:** Tested on GL-MG1300 routers with a custom NetBird 0.28.7 MIPS build and compatible AmneziaWG packages. This is a community/custom project, not an official GL.iNet, NetBird or AmneziaVPN product. Firmware and package compatibility must be checked before installation.
+> **Project status:** Tested on GL-MG1300 routers with a custom NetBird 0.28.7 MIPS build and compatible AmneziaWG packages. This is a community/custom project, not an official GL.iNet, NetBird or AmneziaVPN product. Firmware and package compatibility must be checked before installation. It is recommended the use of at least GL.iNet GL-MT3600BE for better bandwidth.
 
 ## What it does
 
